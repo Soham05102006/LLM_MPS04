@@ -1,0 +1,103 @@
+{
+    "overview": {
+        "totalStudents": 20,
+        "presentToday": 18,
+        "absentToday": 2,
+        "activeInQuiz": 18,
+        "atRisk": 4,
+        "lastUpdated": "2026-02-07T12:12:50+05:30"
+    },
+    "weeklyStats": {
+        "averageAttendance": 90,
+        "bestDay": {
+            "day": "Wednesday",
+            "percentage": 95
+        },
+        "lowestDay": {
+            "day": "Monday",
+            "percentage": 75
+        }
+    },
+    "monthlyStats": {
+        "totalClasses": 22,
+        "averagePerformance": 82,
+        "quizzesCompleted": 8,
+        "assignmentsSubmitted": 156
+    },
+    "recentActivity": [
+        {
+            "id": 1,
+            "type": "quiz",
+            "icon": "📝",
+            "title": "Mathematics Quiz completed",
+            "timestamp": "2026-02-07T10:12:50+05:30",
+            "timeAgo": "2 hours ago"
+        },
+        {
+            "id": 2,
+            "type": "attendance",
+            "icon": "✅",
+            "title": "Attendance marked for today",
+            "timestamp": "2026-02-07T07:12:50+05:30",
+            "timeAgo": "5 hours ago"
+        },
+        {
+            "id": 3,
+            "type": "alert",
+            "icon": "⚠️",
+            "title": "4 students flagged as at-risk",
+            "timestamp": "2026-02-06T12:12:50+05:30",
+            "timeAgo": "1 day ago"
+        }
+    ],
+    "attendanceTrend": [
+        {
+            "date": "2026-02-01",
+            "day": "Saturday",
+            "total": 20,
+            "present": 15,
+            "absent": 5,
+            "percentage": 75
+        },
+        {
+            "date": "2026-02-03",
+            "day": "Monday",
+            "total": 20,
+            "present": 16,
+            "absent": 4,
+            "percentage": 80
+        },
+        {
+            "date": "2026-02-04",
+            "day": "Tuesday",
+            "total": 20,
+            "present": 18,
+            "absent": 2,
+            "percentage": 90
+        },
+        {
+            "date": "2026-02-05",
+            "day": "Wednesday",
+            "total": 20,
+            "present": 19,
+            "absent": 1,
+            "percentage": 95
+        },
+        {
+            "date": "2026-02-06",
+            "day": "Thursday",
+            "total": 20,
+            "present": 17,
+            "absent": 3,
+            "percentage": 85
+        },
+        {
+            "date": "2026-02-07",
+            "day": "Friday",
+            "total": 20,
+            "present": 18,
+            "absent": 2,
+            "percentage": 90
+        }
+    ]
+}

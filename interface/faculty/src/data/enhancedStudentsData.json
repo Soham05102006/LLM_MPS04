@@ -1,0 +1,251 @@
+{
+    "students": [
+        {
+            "id": "S001",
+            "name": "Aarav Kumar",
+            "rollNumber": "2024001",
+            "class": "10-A",
+            "email": "aarav.kumar@school.com",
+            "phone": "+91 98765 00001",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Aarav",
+            "attendance": {
+                "present": 28,
+                "total": 30
+            },
+            "performance": 85,
+            "participation": 90,
+            "quizScores": [
+                85,
+                90,
+                78,
+                92,
+                88
+            ],
+            "lastActive": "2026-02-07T11:30:00+05:30",
+            "quizHistory": [
+                {
+                    "id": "Q001",
+                    "title": "Mathematics - Algebra Quiz",
+                    "date": "2026-02-07",
+                    "score": 88,
+                    "totalMarks": 100,
+                    "status": "attended"
+                },
+                {
+                    "id": "Q002",
+                    "title": "Science - Physics Basics",
+                    "date": "2026-02-05",
+                    "score": 92,
+                    "totalMarks": 100,
+                    "status": "attended"
+                },
+                {
+                    "id": "Q003",
+                    "title": "English - Grammar Test",
+                    "date": "2026-02-03",
+                    "score": 78,
+                    "totalMarks": 100,
+                    "status": "attended"
+                },
+                {
+                    "id": "Q004",
+                    "title": "History - Ancient India",
+                    "date": "2026-02-01",
+                    "score": 90,
+                    "totalMarks": 100,
+                    "status": "attended"
+                },
+                {
+                    "id": "Q005",
+                    "title": "Computer Science - Basics",
+                    "date": "2026-01-30",
+                    "score": 85,
+                    "totalMarks": 100,
+                    "status": "attended"
+                }
+            ],
+            "missedQuizzes": [],
+            "fees": {
+                "totalFees": 50000,
+                "paidAmount": 50000,
+                "pendingAmount": 0,
+                "lastPaymentDate": "2026-01-15",
+                "status": "paid"
+            },
+            "overallProgress": {
+                "academicScore": 85,
+                "attendanceScore": 93,
+                "participationScore": 90,
+                "behaviorScore": 95,
+                "overallGrade": "A"
+            }
+        },
+        {
+            "id": "S002",
+            "name": "Diya Patel",
+            "rollNumber": "2024002",
+            "class": "10-A",
+            "email": "diya.patel@school.com",
+            "phone": "+91 98765 00002",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Diya",
+            "attendance": {
+                "present": 29,
+                "total": 30
+            },
+            "performance": 92,
+            "participation": 95,
+            "quizScores": [
+                95,
+                88,
+                92,
+                90,
+                94
+            ],
+            "lastActive": "2026-02-07T11:45:00+05:30",
+            "quizHistory": [
+                {
+                    "id": "Q001",
+                    "title": "Mathematics - Algebra Quiz",
+                    "date": "2026-02-07",
+                    "score": 94,
+                    "totalMarks": 100,
+                    "status": "attended"
+                },
+                {
+                    "id": "Q002",
+                    "title": "Science - Physics Basics",
+                    "date": "2026-02-05",
+                    "score": 90,
+                    "totalMarks": 100,
+                    "status": "attended"
+                },
+                {
+                    "id": "Q003",
+                    "title": "English - Grammar Test",
+                    "date": "2026-02-03",
+                    "score": 92,
+                    "totalMarks": 100,
+                    "status": "attended"
+                },
+                {
+                    "id": "Q004",
+                    "title": "History - Ancient India",
+                    "date": "2026-02-01",
+                    "score": 88,
+                    "totalMarks": 100,
+                    "status": "attended"
+                },
+                {
+                    "id": "Q005",
+                    "title": "Computer Science - Basics",
+                    "date": "2026-01-30",
+                    "score": 95,
+                    "totalMarks": 100,
+                    "status": "attended"
+                }
+            ],
+            "missedQuizzes": [],
+            "fees": {
+                "totalFees": 50000,
+                "paidAmount": 50000,
+                "pendingAmount": 0,
+                "lastPaymentDate": "2026-01-10",
+                "status": "paid"
+            },
+            "overallProgress": {
+                "academicScore": 92,
+                "attendanceScore": 97,
+                "participationScore": 95,
+                "behaviorScore": 98,
+                "overallGrade": "A+"
+            }
+        },
+        {
+            "id": "S003",
+            "name": "Arjun Singh",
+            "rollNumber": "2024003",
+            "class": "10-A",
+            "email": "arjun.singh@school.com",
+            "phone": "+91 98765 00003",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Arjun",
+            "attendance": {
+                "present": 25,
+                "total": 30
+            },
+            "performance": 78,
+            "participation": 75,
+            "quizScores": [
+                75,
+                80,
+                78,
+                76,
+                82
+            ],
+            "lastActive": "2026-02-07T10:20:00+05:30",
+            "quizHistory": [
+                {
+                    "id": "Q001",
+                    "title": "Mathematics - Algebra Quiz",
+                    "date": "2026-02-07",
+                    "score": 82,
+                    "totalMarks": 100,
+                    "status": "attended"
+                },
+                {
+                    "id": "Q002",
+                    "title": "Science - Physics Basics",
+                    "date": "2026-02-05",
+                    "score": 76,
+                    "totalMarks": 100,
+                    "status": "attended"
+                },
+                {
+                    "id": "Q003",
+                    "title": "English - Grammar Test",
+                    "date": "2026-02-03",
+                    "score": 0,
+                    "totalMarks": 100,
+                    "status": "missed"
+                },
+                {
+                    "id": "Q004",
+                    "title": "History - Ancient India",
+                    "date": "2026-02-01",
+                    "score": 78,
+                    "totalMarks": 100,
+                    "status": "attended"
+                },
+                {
+                    "id": "Q005",
+                    "title": "Computer Science - Basics",
+                    "date": "2026-01-30",
+                    "score": 80,
+                    "totalMarks": 100,
+                    "status": "attended"
+                }
+            ],
+            "missedQuizzes": [
+                {
+                    "id": "Q003",
+                    "title": "English - Grammar Test",
+                    "date": "2026-02-03",
+                    "reason": "Absent"
+                }
+            ],
+            "fees": {
+                "totalFees": 50000,
+                "paidAmount": 35000,
+                "pendingAmount": 15000,
+                "lastPaymentDate": "2026-01-05",
+                "status": "partial"
+            },
+            "overallProgress": {
+                "academicScore": 78,
+                "attendanceScore": 83,
+                "participationScore": 75,
+                "behaviorScore": 80,
+                "overallGrade": "B"
+            }
+        }
+    ]
+}

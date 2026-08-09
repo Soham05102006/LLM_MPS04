@@ -1,0 +1,13 @@
+{
+    "teacher": {
+        "id": "T001",
+        "name": "Dr. Priya Sharma",
+        "email": "teacher@school.com",
+        "password": "teacher123",
+        "subject": "Computer Science",
+        "department": "Technology",
+        "phone": "+91 98765 43210",
+        "joinedDate": "2020-06-15",
+        "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=teacher"
+    }
+}
