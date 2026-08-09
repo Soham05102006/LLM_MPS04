@@ -1,0 +1,668 @@
+{
+    "student": {
+        "id": "S001",
+        "name": "Aarav Kumar",
+        "prn": "2024CE001",
+        "branch": "Computer Engineering",
+        "year": "Second Year",
+        "semester": "Semester IV",
+        "section": "A",
+        "division": "CE-A",
+        "rollNo": "14",
+        "email": "aarav.kumar@college.edu",
+        "phone": "+91 98765 43210",
+        "dob": "2005-03-15",
+        "bloodGroup": "O+",
+        "address": "42, Shivaji Nagar, Pune - 411005, Maharashtra",
+        "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=AaravKumar",
+        "admissionYear": "2023",
+        "category": "General",
+        "parent": {
+            "fatherName": "Rajesh Kumar",
+            "fatherPhone": "+91 98765 11111",
+            "fatherOccupation": "Software Engineer",
+            "motherName": "Priya Kumar",
+            "motherPhone": "+91 98765 22222",
+            "motherOccupation": "Teacher",
+            "guardianEmail": "rajesh.kumar@gmail.com",
+            "annualIncome": "₹12,00,000"
+        },
+        "academic": {
+            "cgpa": 8.45,
+            "sgpa": 8.72,
+            "currentSemester": 4,
+            "totalCredits": 96,
+            "completedCredits": 72,
+            "backlogs": 0
+        }
+    },
+    "attendance": {
+        "overall": 84.5,
+        "subjects": [
+            {
+                "code": "CE401",
+                "name": "Data Structures & Algorithms",
+                "faculty": "Dr. Meera Joshi",
+                "totalClasses": 48,
+                "attended": 44,
+                "percentage": 91.7
+            },
+            {
+                "code": "CE402",
+                "name": "Database Management Systems",
+                "faculty": "Prof. Suresh Patil",
+                "totalClasses": 42,
+                "attended": 38,
+                "percentage": 90.5
+            },
+            {
+                "code": "CE403",
+                "name": "Computer Networks",
+                "faculty": "Dr. Anita Sharma",
+                "totalClasses": 45,
+                "attended": 32,
+                "percentage": 71.1
+            },
+            {
+                "code": "CE404",
+                "name": "Operating Systems",
+                "faculty": "Prof. Vikram Desai",
+                "totalClasses": 40,
+                "attended": 28,
+                "percentage": 70.0
+            },
+            {
+                "code": "CE405",
+                "name": "Software Engineering",
+                "faculty": "Dr. Kavita Rao",
+                "totalClasses": 36,
+                "attended": 34,
+                "percentage": 94.4
+            },
+            {
+                "code": "CE406",
+                "name": "Engineering Mathematics IV",
+                "faculty": "Prof. Arun Kulkarni",
+                "totalClasses": 38,
+                "attended": 35,
+                "percentage": 92.1
+            }
+        ],
+        "monthly": {
+            "labels": [
+                "Aug",
+                "Sep",
+                "Oct",
+                "Nov",
+                "Dec",
+                "Jan"
+            ],
+            "data": [
+                88,
+                92,
+                78,
+                85,
+                80,
+                84
+            ]
+        },
+        "weekly": {
+            "labels": [
+                "Mon",
+                "Tue",
+                "Wed",
+                "Thu",
+                "Fri",
+                "Sat"
+            ],
+            "data": [
+                5,
+                4,
+                6,
+                5,
+                5,
+                3
+            ]
+        }
+    },
+    "exams": {
+        "internal": [
+            {
+                "subject": "Data Structures & Algorithms",
+                "code": "CE401",
+                "ut1": 18,
+                "ut2": 20,
+                "assignment": 9,
+                "total": 47,
+                "maxTotal": 50
+            },
+            {
+                "subject": "Database Management Systems",
+                "code": "CE402",
+                "ut1": 17,
+                "ut2": 19,
+                "assignment": 10,
+                "total": 46,
+                "maxTotal": 50
+            },
+            {
+                "subject": "Computer Networks",
+                "code": "CE403",
+                "ut1": 14,
+                "ut2": 15,
+                "assignment": 8,
+                "total": 37,
+                "maxTotal": 50
+            },
+            {
+                "subject": "Operating Systems",
+                "code": "CE404",
+                "ut1": 13,
+                "ut2": 16,
+                "assignment": 7,
+                "total": 36,
+                "maxTotal": 50
+            },
+            {
+                "subject": "Software Engineering",
+                "code": "CE405",
+                "ut1": 19,
+                "ut2": 20,
+                "assignment": 10,
+                "total": 49,
+                "maxTotal": 50
+            },
+            {
+                "subject": "Engineering Mathematics IV",
+                "code": "CE406",
+                "ut1": 16,
+                "ut2": 18,
+                "assignment": 9,
+                "total": 43,
+                "maxTotal": 50
+            }
+        ],
+        "semesterResults": [
+            {
+                "semester": "Semester I",
+                "sgpa": 8.10,
+                "subjects": [
+                    {
+                        "code": "CE101",
+                        "name": "Engineering Mathematics I",
+                        "credits": 4,
+                        "grade": "A",
+                        "gradePoints": 9,
+                        "status": "Pass"
+                    },
+                    {
+                        "code": "CE102",
+                        "name": "Engineering Physics",
+                        "credits": 4,
+                        "grade": "B+",
+                        "gradePoints": 8,
+                        "status": "Pass"
+                    },
+                    {
+                        "code": "CE103",
+                        "name": "Engineering Chemistry",
+                        "credits": 4,
+                        "grade": "B",
+                        "gradePoints": 7,
+                        "status": "Pass"
+                    },
+                    {
+                        "code": "CE104",
+                        "name": "Basic Electronics",
+                        "credits": 3,
+                        "grade": "A",
+                        "gradePoints": 9,
+                        "status": "Pass"
+                    },
+                    {
+                        "code": "CE105",
+                        "name": "Programming Fundamentals",
+                        "credits": 4,
+                        "grade": "A+",
+                        "gradePoints": 10,
+                        "status": "Pass"
+                    }
+                ]
+            },
+            {
+                "semester": "Semester II",
+                "sgpa": 8.35,
+                "subjects": [
+                    {
+                        "code": "CE201",
+                        "name": "Engineering Mathematics II",
+                        "credits": 4,
+                        "grade": "A",
+                        "gradePoints": 9,
+                        "status": "Pass"
+                    },
+                    {
+                        "code": "CE202",
+                        "name": "Data Structures",
+                        "credits": 4,
+                        "grade": "A+",
+                        "gradePoints": 10,
+                        "status": "Pass"
+                    },
+                    {
+                        "code": "CE203",
+                        "name": "Digital Logic Design",
+                        "credits": 3,
+                        "grade": "B+",
+                        "gradePoints": 8,
+                        "status": "Pass"
+                    },
+                    {
+                        "code": "CE204",
+                        "name": "Object Oriented Programming",
+                        "credits": 4,
+                        "grade": "A",
+                        "gradePoints": 9,
+                        "status": "Pass"
+                    },
+                    {
+                        "code": "CE205",
+                        "name": "Engineering Graphics",
+                        "credits": 3,
+                        "grade": "B",
+                        "gradePoints": 7,
+                        "status": "Pass"
+                    }
+                ]
+            },
+            {
+                "semester": "Semester III",
+                "sgpa": 8.50,
+                "subjects": [
+                    {
+                        "code": "CE301",
+                        "name": "Engineering Mathematics III",
+                        "credits": 4,
+                        "grade": "A",
+                        "gradePoints": 9,
+                        "status": "Pass"
+                    },
+                    {
+                        "code": "CE302",
+                        "name": "Computer Organization",
+                        "credits": 4,
+                        "grade": "A+",
+                        "gradePoints": 10,
+                        "status": "Pass"
+                    },
+                    {
+                        "code": "CE303",
+                        "name": "Discrete Mathematics",
+                        "credits": 3,
+                        "grade": "A",
+                        "gradePoints": 9,
+                        "status": "Pass"
+                    },
+                    {
+                        "code": "CE304",
+                        "name": "Design & Analysis of Algorithms",
+                        "credits": 4,
+                        "grade": "B+",
+                        "gradePoints": 8,
+                        "status": "Pass"
+                    },
+                    {
+                        "code": "CE305",
+                        "name": "Web Technologies",
+                        "credits": 3,
+                        "grade": "A+",
+                        "gradePoints": 10,
+                        "status": "Pass"
+                    }
+                ]
+            }
+        ],
+        "cgpa": 8.45
+    },
+    "courses": {
+        "current": [
+            {
+                "code": "CE401",
+                "name": "Data Structures & Algorithms",
+                "faculty": "Dr. Meera Joshi",
+                "credits": 4,
+                "type": "Theory",
+                "schedule": [
+                    {
+                        "day": "Monday",
+                        "time": "9:00 - 10:00",
+                        "room": "LH-201"
+                    },
+                    {
+                        "day": "Wednesday",
+                        "time": "11:00 - 12:00",
+                        "room": "LH-201"
+                    },
+                    {
+                        "day": "Friday",
+                        "time": "10:00 - 11:00",
+                        "room": "LH-201"
+                    }
+                ]
+            },
+            {
+                "code": "CE402",
+                "name": "Database Management Systems",
+                "faculty": "Prof. Suresh Patil",
+                "credits": 4,
+                "type": "Theory",
+                "schedule": [
+                    {
+                        "day": "Tuesday",
+                        "time": "9:00 - 10:00",
+                        "room": "LH-202"
+                    },
+                    {
+                        "day": "Thursday",
+                        "time": "10:00 - 11:00",
+                        "room": "LH-202"
+                    },
+                    {
+                        "day": "Saturday",
+                        "time": "9:00 - 10:00",
+                        "room": "LH-202"
+                    }
+                ]
+            },
+            {
+                "code": "CE403",
+                "name": "Computer Networks",
+                "faculty": "Dr. Anita Sharma",
+                "credits": 4,
+                "type": "Theory",
+                "schedule": [
+                    {
+                        "day": "Monday",
+                        "time": "11:00 - 12:00",
+                        "room": "LH-203"
+                    },
+                    {
+                        "day": "Wednesday",
+                        "time": "9:00 - 10:00",
+                        "room": "LH-203"
+                    },
+                    {
+                        "day": "Friday",
+                        "time": "12:00 - 1:00",
+                        "room": "LH-203"
+                    }
+                ]
+            },
+            {
+                "code": "CE404",
+                "name": "Operating Systems",
+                "faculty": "Prof. Vikram Desai",
+                "credits": 4,
+                "type": "Theory",
+                "schedule": [
+                    {
+                        "day": "Tuesday",
+                        "time": "11:00 - 12:00",
+                        "room": "LH-204"
+                    },
+                    {
+                        "day": "Thursday",
+                        "time": "12:00 - 1:00",
+                        "room": "LH-204"
+                    },
+                    {
+                        "day": "Saturday",
+                        "time": "10:00 - 11:00",
+                        "room": "LH-204"
+                    }
+                ]
+            },
+            {
+                "code": "CE405",
+                "name": "Software Engineering",
+                "faculty": "Dr. Kavita Rao",
+                "credits": 3,
+                "type": "Theory",
+                "schedule": [
+                    {
+                        "day": "Monday",
+                        "time": "2:00 - 3:00",
+                        "room": "LH-205"
+                    },
+                    {
+                        "day": "Thursday",
+                        "time": "2:00 - 3:00",
+                        "room": "LH-205"
+                    }
+                ]
+            },
+            {
+                "code": "CE406",
+                "name": "Engineering Mathematics IV",
+                "faculty": "Prof. Arun Kulkarni",
+                "credits": 4,
+                "type": "Theory",
+                "schedule": [
+                    {
+                        "day": "Tuesday",
+                        "time": "2:00 - 3:00",
+                        "room": "LH-101"
+                    },
+                    {
+                        "day": "Wednesday",
+                        "time": "2:00 - 3:00",
+                        "room": "LH-101"
+                    },
+                    {
+                        "day": "Friday",
+                        "time": "2:00 - 3:00",
+                        "room": "LH-101"
+                    }
+                ]
+            },
+            {
+                "code": "CE407L",
+                "name": "DBMS Lab",
+                "faculty": "Prof. Suresh Patil",
+                "credits": 2,
+                "type": "Lab",
+                "schedule": [
+                    {
+                        "day": "Wednesday",
+                        "time": "3:00 - 5:00",
+                        "room": "Lab-301"
+                    }
+                ]
+            },
+            {
+                "code": "CE408L",
+                "name": "Networks Lab",
+                "faculty": "Dr. Anita Sharma",
+                "credits": 2,
+                "type": "Lab",
+                "schedule": [
+                    {
+                        "day": "Friday",
+                        "time": "3:00 - 5:00",
+                        "room": "Lab-302"
+                    }
+                ]
+            }
+        ],
+        "upcomingClasses": [
+            {
+                "subject": "Data Structures & Algorithms",
+                "time": "9:00 AM",
+                "room": "LH-201",
+                "faculty": "Dr. Meera Joshi",
+                "type": "Theory"
+            },
+            {
+                "subject": "Computer Networks",
+                "time": "11:00 AM",
+                "room": "LH-203",
+                "faculty": "Dr. Anita Sharma",
+                "type": "Theory"
+            },
+            {
+                "subject": "Software Engineering",
+                "time": "2:00 PM",
+                "room": "LH-205",
+                "faculty": "Dr. Kavita Rao",
+                "type": "Theory"
+            }
+        ]
+    },
+    "fees": {
+        "summary": {
+            "totalFees": 125000,
+            "paidAmount": 95000,
+            "pendingAmount": 30000
+        },
+        "breakdown": [
+            {
+                "id": "F001",
+                "description": "Tuition Fees",
+                "amount": 80000,
+                "dueDate": "2024-07-31",
+                "paidDate": "2024-07-25",
+                "status": "Paid",
+                "receipt": "REC-2024-001"
+            },
+            {
+                "id": "F002",
+                "description": "Examination Fees",
+                "amount": 5000,
+                "dueDate": "2024-10-15",
+                "paidDate": "2024-10-10",
+                "status": "Paid",
+                "receipt": "REC-2024-002"
+            },
+            {
+                "id": "F003",
+                "description": "Library Fees",
+                "amount": 2000,
+                "dueDate": "2024-07-31",
+                "paidDate": "2024-07-25",
+                "status": "Paid",
+                "receipt": "REC-2024-003"
+            },
+            {
+                "id": "F004",
+                "description": "Laboratory Fees",
+                "amount": 8000,
+                "dueDate": "2024-07-31",
+                "paidDate": "2024-07-25",
+                "status": "Paid",
+                "receipt": "REC-2024-004"
+            },
+            {
+                "id": "F005",
+                "description": "Development Fees",
+                "amount": 10000,
+                "dueDate": "2025-01-31",
+                "paidDate": null,
+                "status": "Unpaid",
+                "receipt": null
+            },
+            {
+                "id": "F006",
+                "description": "Sports & Cultural Fees",
+                "amount": 3000,
+                "dueDate": "2025-01-31",
+                "paidDate": null,
+                "status": "Unpaid",
+                "receipt": null
+            },
+            {
+                "id": "F007",
+                "description": "Hostel Fees (Sem IV)",
+                "amount": 17000,
+                "dueDate": "2025-02-28",
+                "paidDate": null,
+                "status": "Unpaid",
+                "receipt": null
+            }
+        ],
+        "paymentHistory": [
+            {
+                "txnId": "TXN20240725001",
+                "date": "2024-07-25",
+                "amount": 95000,
+                "mode": "Online (Net Banking)",
+                "status": "Success",
+                "receipt": "REC-2024-001"
+            }
+        ]
+    },
+    "notices": [
+        {
+            "id": "N001",
+            "title": "Mid-Semester Examination Schedule Released",
+            "content": "The mid-semester examination schedule for Semester IV has been released. Examinations will commence from March 10, 2025.",
+            "date": "2026-02-18",
+            "priority": "High",
+            "category": "Examination",
+            "postedBy": "Examination Department"
+        },
+        {
+            "id": "N002",
+            "title": "Fee Payment Deadline Extended",
+            "content": "The deadline for payment of Development Fees and Sports & Cultural Fees has been extended to February 28, 2025.",
+            "date": "2026-02-15",
+            "priority": "High",
+            "category": "Fees",
+            "postedBy": "Accounts Department"
+        },
+        {
+            "id": "N003",
+            "title": "National Level Hackathon - Registrations Open",
+            "content": "Registrations are now open for the National Level Hackathon 2025 to be held on March 20-21, 2025. Last date: March 5, 2025.",
+            "date": "2026-02-12",
+            "priority": "Medium",
+            "category": "Event",
+            "postedBy": "Student Activity Cell"
+        },
+        {
+            "id": "N004",
+            "title": "Library Book Return Notice",
+            "content": "All students who have borrowed books from the central library are requested to return them by February 25, 2025.",
+            "date": "2026-02-10",
+            "priority": "Medium",
+            "category": "Library",
+            "postedBy": "Library Department"
+        },
+        {
+            "id": "N005",
+            "title": "Guest Lecture on Cloud Computing",
+            "content": "A guest lecture by Mr. Rahul Mehta (Senior Architect, TCS) on February 22, 2025 at 2:00 PM in Seminar Hall.",
+            "date": "2026-02-08",
+            "priority": "Medium",
+            "category": "Academic",
+            "postedBy": "Department of Computer Engineering"
+        },
+        {
+            "id": "N006",
+            "title": "Sports Day Registration",
+            "content": "Annual Sports Day will be held on March 5, 2025. Register at the Physical Education Department before February 28, 2025.",
+            "date": "2026-02-05",
+            "priority": "Low",
+            "category": "Sports",
+            "postedBy": "Physical Education Department"
+        },
+        {
+            "id": "N007",
+            "title": "Placement Drive - Infosys",
+            "content": "Infosys campus placement drive for 2025 batch on March 15, 2025. Eligible: CGPA ≥ 7.0, no active backlogs.",
+            "date": "2026-02-03",
+            "priority": "High",
+            "category": "Placement",
+            "postedBy": "Training & Placement Cell"
+        }
+    ]
+}
