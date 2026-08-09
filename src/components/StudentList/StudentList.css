@@ -1,0 +1,145 @@
+.student-list-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md) var(--spacing-lg);
+    background: var(--dark-surface);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.search-icon {
+    font-size: 1.25rem;
+}
+
+.search-input {
+    border: none;
+    background: transparent;
+}
+
+.table-container {
+    overflow-x: auto;
+    padding: 0;
+}
+
+.student-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.student-table thead {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.student-table th {
+    padding: var(--spacing-md) var(--spacing-lg);
+    text-align: left;
+    font-size: var(--font-size-sm);
+    font-weight: 700;
+    color: var(--dark-text);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.student-table th.sortable {
+    cursor: pointer;
+    user-select: none;
+    transition: color var(--transition-fast);
+}
+
+.student-table th.sortable:hover {
+    color: var(--primary-400);
+}
+
+.student-row {
+    cursor: pointer;
+    transition: background var(--transition-fast);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.student-row:last-child {
+    border-bottom: none;
+}
+
+.student-table td {
+    padding: var(--spacing-md) var(--spacing-lg);
+    color: var(--dark-text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+.student-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-full);
+    object-fit: cover;
+}
+
+.student-name {
+    font-weight: 600;
+    color: var(--dark-text);
+}
+
+.progress-bar-container {
+    position: relative;
+    width: 100px;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    border-radius: var(--radius-full);
+    transition: width var(--transition-slow);
+}
+
+.progress-text {
+    position: absolute;
+    right: -35px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    color: var(--dark-text);
+}
+
+.status-badge {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.no-results {
+    padding: var(--spacing-2xl);
+    text-align: center;
+    color: var(--dark-text-secondary);
+}
+
+@media (max-width: 768px) {
+    .student-table {
+        font-size: var(--font-size-xs);
+    }
+
+    .student-table th,
+    .student-table td {
+        padding: var(--spacing-sm);
+    }
+
+    .progress-bar-container {
+        width: 60px;
+    }
+
+    .progress-text {
+        display: none;
+    }
+}
