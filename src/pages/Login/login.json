@@ -1,0 +1,67 @@
+{
+  "theme": {
+    "name": "edusity-style",
+    "primaryColor": "#2E3A9E",
+    "secondaryColor": "#4F6DF5",
+    "backgroundColor": "#ffffff",
+    "fontFamily": "Poppins, sans-serif",
+    "borderRadius": "12px",
+    "shadow": "0 10px 25px rgba(0,0,0,0.08)"
+  },
+
+  "navbar": {
+    "logo": "SG Education",
+    "menu": ["Home", "Programs", "About", "Campus", "Testimonials", "Contact"]
+  },
+
+  "loginPage": {
+    "title": "Welcome to SG Education Portal",
+    "subtitle": "Login to access Student or Faculty Dashboard",
+
+    "layout": "center-card",
+
+    "card": {
+      "width": "420px",
+      "padding": "40px",
+      "background": "#ffffff",
+      "borderRadius": "12px",
+      "shadow": "0 10px 25px rgba(0,0,0,0.08)"
+    },
+
+    "fields": [
+      {
+        "label": "Email",
+        "name": "email",
+        "type": "text",
+        "placeholder": "Enter your email"
+      },
+      {
+        "label": "Password",
+        "name": "password",
+        "type": "password",
+        "placeholder": "Enter your password"
+      },
+      {
+        "label": "Login As",
+        "name": "role",
+        "type": "radio",
+        "options": [
+          { "label": "Student", "value": "student" },
+          { "label": "Faculty", "value": "faculty" }
+        ]
+      }
+    ],
+
+    "button": {
+      "text": "Login",
+      "color": "#2E3A9E",
+      "textColor": "#ffffff",
+      "hoverColor": "#1F2A7C"
+    },
+
+    "redirect": {
+      "student": "/student",
+      "faculty": "/faculty"
+    }
+  }
+}
