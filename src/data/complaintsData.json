@@ -1,0 +1,168 @@
+{
+    "complaints": [
+        {
+            "id": "C001",
+            "message": "The classroom projector is not working properly. It keeps disconnecting during lectures.",
+            "timestamp": "2026-02-07T09:30:00+05:30",
+            "category": "infrastructure",
+            "isAbusive": false,
+            "importance": "high"
+        },
+        {
+            "id": "C002",
+            "message": "Need more practice problems for mathematics. Current homework is not enough.",
+            "timestamp": "2026-02-07T10:15:00+05:30",
+            "category": "academic",
+            "isAbusive": false,
+            "importance": "medium"
+        },
+        {
+            "id": "C003",
+            "message": "This is stupid and waste of time!!!",
+            "timestamp": "2026-02-07T11:00:00+05:30",
+            "category": "general",
+            "isAbusive": true,
+            "importance": "low"
+        },
+        {
+            "id": "C004",
+            "message": "Library books are outdated. We need more recent publications for research.",
+            "timestamp": "2026-02-07T11:45:00+05:30",
+            "category": "infrastructure",
+            "isAbusive": false,
+            "importance": "high"
+        },
+        {
+            "id": "C005",
+            "message": "Can we have more interactive sessions instead of just lectures?",
+            "timestamp": "2026-02-07T12:30:00+05:30",
+            "category": "academic",
+            "isAbusive": false,
+            "importance": "medium"
+        },
+        {
+            "id": "C006",
+            "message": "I hate everything about this class",
+            "timestamp": "2026-02-07T13:15:00+05:30",
+            "category": "general",
+            "isAbusive": true,
+            "importance": "low"
+        },
+        {
+            "id": "C007",
+            "message": "The cafeteria food quality has decreased. Please look into this matter.",
+            "timestamp": "2026-02-07T14:00:00+05:30",
+            "category": "facilities",
+            "isAbusive": false,
+            "importance": "medium"
+        },
+        {
+            "id": "C008",
+            "message": "Computer lab needs more systems. Current ones are insufficient for the class size.",
+            "timestamp": "2026-02-07T14:45:00+05:30",
+            "category": "infrastructure",
+            "isAbusive": false,
+            "importance": "high"
+        },
+        {
+            "id": "C009",
+            "message": "Whatever, don't care",
+            "timestamp": "2026-02-07T15:30:00+05:30",
+            "category": "general",
+            "isAbusive": false,
+            "importance": "low"
+        },
+        {
+            "id": "C010",
+            "message": "Request for additional study materials for upcoming exams. Current resources are limited.",
+            "timestamp": "2026-02-07T16:15:00+05:30",
+            "category": "academic",
+            "isAbusive": false,
+            "importance": "high"
+        },
+        {
+            "id": "C011",
+            "message": "The AC in classroom 301 is too cold. Many students are uncomfortable.",
+            "timestamp": "2026-02-07T17:00:00+05:30",
+            "category": "facilities",
+            "isAbusive": false,
+            "importance": "medium"
+        },
+        {
+            "id": "C012",
+            "message": "This teacher is the worst",
+            "timestamp": "2026-02-07T17:45:00+05:30",
+            "category": "general",
+            "isAbusive": true,
+            "importance": "low"
+        },
+        {
+            "id": "C013",
+            "message": "Need better internet connectivity in the campus. Current WiFi is very slow.",
+            "timestamp": "2026-02-07T18:30:00+05:30",
+            "category": "infrastructure",
+            "isAbusive": false,
+            "importance": "high"
+        },
+        {
+            "id": "C014",
+            "message": "Can we have extended library hours during exam weeks?",
+            "timestamp": "2026-02-07T19:15:00+05:30",
+            "category": "facilities",
+            "isAbusive": false,
+            "importance": "medium"
+        },
+        {
+            "id": "C015",
+            "message": "Parking space is insufficient. Need more slots for students.",
+            "timestamp": "2026-02-07T20:00:00+05:30",
+            "category": "infrastructure",
+            "isAbusive": false,
+            "importance": "medium"
+        },
+        {
+            "id": "C016",
+            "message": "Science lab equipment needs maintenance. Some instruments are not functioning.",
+            "timestamp": "2026-02-07T20:45:00+05:30",
+            "category": "infrastructure",
+            "isAbusive": false,
+            "importance": "high"
+        },
+        {
+            "id": "C017",
+            "message": "Boring class",
+            "timestamp": "2026-02-07T21:30:00+05:30",
+            "category": "general",
+            "isAbusive": false,
+            "importance": "low"
+        },
+        {
+            "id": "C018",
+            "message": "Request for career counseling sessions. Would help with future planning.",
+            "timestamp": "2026-02-07T22:15:00+05:30",
+            "category": "academic",
+            "isAbusive": false,
+            "importance": "high"
+        },
+        {
+            "id": "C019",
+            "message": "Drinking water filters need replacement. Water tastes odd.",
+            "timestamp": "2026-02-07T23:00:00+05:30",
+            "category": "facilities",
+            "isAbusive": false,
+            "importance": "high"
+        },
+        {
+            "id": "C020",
+            "message": "Can we have more group study areas? Current spaces are always occupied.",
+            "timestamp": "2026-02-07T23:25:00+05:30",
+            "category": "facilities",
+            "isAbusive": false,
+            "importance": "medium"
+        }
+    ],
+    "metadata": {
+        "totalComplaints": 20,
+        "lastUpdated": "2026-02-07T23:25:11+05:30"
+    }
+}
