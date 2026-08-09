@@ -1,0 +1,470 @@
+{
+    "students": [
+        {
+            "id": "S001",
+            "name": "Aarav Kumar",
+            "rollNumber": "2024001",
+            "class": "10-A",
+            "email": "aarav.kumar@school.com",
+            "phone": "+91 98765 00001",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Aarav",
+            "attendance": {
+                "present": 28,
+                "total": 30
+            },
+            "performance": 85,
+            "participation": 90,
+            "quizScores": [
+                85,
+                90,
+                78,
+                92,
+                88
+            ],
+            "lastActive": "2026-02-07T11:30:00+05:30"
+        },
+        {
+            "id": "S002",
+            "name": "Diya Patel",
+            "rollNumber": "2024002",
+            "class": "10-A",
+            "email": "diya.patel@school.com",
+            "phone": "+91 98765 00002",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Diya",
+            "attendance": {
+                "present": 29,
+                "total": 30
+            },
+            "performance": 92,
+            "participation": 95,
+            "quizScores": [
+                95,
+                88,
+                92,
+                90,
+                94
+            ],
+            "lastActive": "2026-02-07T11:45:00+05:30"
+        },
+        {
+            "id": "S003",
+            "name": "Arjun Singh",
+            "rollNumber": "2024003",
+            "class": "10-A",
+            "email": "arjun.singh@school.com",
+            "phone": "+91 98765 00003",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Arjun",
+            "attendance": {
+                "present": 25,
+                "total": 30
+            },
+            "performance": 78,
+            "participation": 75,
+            "quizScores": [
+                75,
+                80,
+                78,
+                76,
+                82
+            ],
+            "lastActive": "2026-02-07T10:20:00+05:30"
+        },
+        {
+            "id": "S004",
+            "name": "Anaya Awatare",
+            "rollNumber": "2024004",
+            "class": "10-A",
+            "email": "anaya.awatare@school.com",
+            "phone": "+91 98765 00004",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Ananya",
+            "attendance": {
+                "present": 30,
+                "total": 30
+            },
+            "performance": 95,
+            "participation": 98,
+            "quizScores": [
+                98,
+                95,
+                96,
+                94,
+                97
+            ],
+            "lastActive": "2026-02-07T12:00:00+05:30"
+        },
+        {
+            "id": "S005",
+            "name": "Vihaan Reddy",
+            "rollNumber": "2024005",
+            "class": "10-A",
+            "email": "vihaan.reddy@school.com",
+            "phone": "+91 98765 00005",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Vihaan",
+            "attendance": {
+                "present": 27,
+                "total": 30
+            },
+            "performance": 88,
+            "participation": 85,
+            "quizScores": [
+                88,
+                85,
+                90,
+                87,
+                89
+            ],
+            "lastActive": "2026-02-07T11:15:00+05:30"
+        },
+        {
+            "id": "S006",
+            "name": "Saanvi Gupta",
+            "rollNumber": "2024006",
+            "class": "10-A",
+            "email": "saanvi.gupta@school.com",
+            "phone": "+91 98765 00006",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Saanvi",
+            "attendance": {
+                "present": 26,
+                "total": 30
+            },
+            "performance": 82,
+            "participation": 80,
+            "quizScores": [
+                82,
+                84,
+                80,
+                85,
+                83
+            ],
+            "lastActive": "2026-02-07T10:50:00+05:30"
+        },
+        {
+            "id": "S007",
+            "name": "Aditya Verma",
+            "rollNumber": "2024007",
+            "class": "10-A",
+            "email": "aditya.verma@school.com",
+            "phone": "+91 98765 00007",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Aditya",
+            "attendance": {
+                "present": 22,
+                "total": 30
+            },
+            "performance": 65,
+            "participation": 60,
+            "quizScores": [
+                65,
+                68,
+                62,
+                70,
+                67
+            ],
+            "lastActive": "2026-02-07T09:30:00+05:30"
+        },
+        {
+            "id": "S008",
+            "name": "Ishita Joshi",
+            "rollNumber": "2024008",
+            "class": "10-A",
+            "email": "ishita.joshi@school.com",
+            "phone": "+91 98765 00008",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Ishita",
+            "attendance": {
+                "present": 28,
+                "total": 30
+            },
+            "performance": 90,
+            "participation": 92,
+            "quizScores": [
+                90,
+                92,
+                88,
+                91,
+                93
+            ],
+            "lastActive": "2026-02-07T11:55:00+05:30"
+        },
+        {
+            "id": "S009",
+            "name": "Kabir Mehta",
+            "rollNumber": "2024009",
+            "class": "10-A",
+            "email": "kabir.mehta@school.com",
+            "phone": "+91 98765 00009",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Kabir",
+            "attendance": {
+                "present": 29,
+                "total": 30
+            },
+            "performance": 87,
+            "participation": 88,
+            "quizScores": [
+                87,
+                89,
+                85,
+                88,
+                90
+            ],
+            "lastActive": "2026-02-07T11:40:00+05:30"
+        },
+        {
+            "id": "S010",
+            "name": "Myra Nair",
+            "rollNumber": "2024010",
+            "class": "10-A",
+            "email": "myra.nair@school.com",
+            "phone": "+91 98765 00010",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Myra",
+            "attendance": {
+                "present": 27,
+                "total": 30
+            },
+            "performance": 84,
+            "participation": 86,
+            "quizScores": [
+                84,
+                86,
+                82,
+                87,
+                85
+            ],
+            "lastActive": "2026-02-07T11:25:00+05:30"
+        },
+        {
+            "id": "S011",
+            "name": "Reyansh Kapoor",
+            "rollNumber": "2024011",
+            "class": "10-A",
+            "email": "reyansh.kapoor@school.com",
+            "phone": "+91 98765 00011",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Reyansh",
+            "attendance": {
+                "present": 20,
+                "total": 30
+            },
+            "performance": 58,
+            "participation": 55,
+            "quizScores": [
+                58,
+                60,
+                55,
+                62,
+                59
+            ],
+            "lastActive": "2026-02-07T09:00:00+05:30"
+        },
+        {
+            "id": "S012",
+            "name": "Kiara Desai",
+            "rollNumber": "2024012",
+            "class": "10-A",
+            "email": "kiara.desai@school.com",
+            "phone": "+91 98765 00012",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Kiara",
+            "attendance": {
+                "present": 28,
+                "total": 30
+            },
+            "performance": 91,
+            "participation": 93,
+            "quizScores": [
+                91,
+                93,
+                89,
+                92,
+                94
+            ],
+            "lastActive": "2026-02-07T12:05:00+05:30"
+        },
+        {
+            "id": "S013",
+            "name": "Ayaan Khan",
+            "rollNumber": "2024013",
+            "class": "10-A",
+            "email": "ayaan.khan@school.com",
+            "phone": "+91 98765 00013",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Ayaan",
+            "attendance": {
+                "present": 26,
+                "total": 30
+            },
+            "performance": 80,
+            "participation": 78,
+            "quizScores": [
+                80,
+                82,
+                78,
+                81,
+                83
+            ],
+            "lastActive": "2026-02-07T10:45:00+05:30"
+        },
+        {
+            "id": "S014",
+            "name": "Navya Iyer",
+            "rollNumber": "2024014",
+            "class": "10-A",
+            "email": "navya.iyer@school.com",
+            "phone": "+91 98765 00014",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Navya",
+            "attendance": {
+                "present": 29,
+                "total": 30
+            },
+            "performance": 89,
+            "participation": 90,
+            "quizScores": [
+                89,
+                90,
+                87,
+                91,
+                88
+            ],
+            "lastActive": "2026-02-07T11:50:00+05:30"
+        },
+        {
+            "id": "S015",
+            "name": "Shaurya Rao",
+            "rollNumber": "2024015",
+            "class": "10-A",
+            "email": "shaurya.rao@school.com",
+            "phone": "+91 98765 00015",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Shaurya",
+            "attendance": {
+                "present": 25,
+                "total": 30
+            },
+            "performance": 75,
+            "participation": 72,
+            "quizScores": [
+                75,
+                77,
+                73,
+                76,
+                78
+            ],
+            "lastActive": "2026-02-07T10:15:00+05:30"
+        },
+        {
+            "id": "S016",
+            "name": "Aadhya Pillai",
+            "rollNumber": "2024016",
+            "class": "10-A",
+            "email": "aadhya.pillai@school.com",
+            "phone": "+91 98765 00016",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Aadhya",
+            "attendance": {
+                "present": 30,
+                "total": 30
+            },
+            "performance": 96,
+            "participation": 97,
+            "quizScores": [
+                96,
+                97,
+                95,
+                98,
+                96
+            ],
+            "lastActive": "2026-02-07T12:10:00+05:30"
+        },
+        {
+            "id": "S017",
+            "name": "Vivaan Malhotra",
+            "rollNumber": "2024017",
+            "class": "10-A",
+            "email": "vivaan.malhotra@school.com",
+            "phone": "+91 98765 00017",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Vivaan",
+            "attendance": {
+                "present": 27,
+                "total": 30
+            },
+            "performance": 83,
+            "participation": 84,
+            "quizScores": [
+                83,
+                85,
+                81,
+                84,
+                86
+            ],
+            "lastActive": "2026-02-07T11:20:00+05:30"
+        },
+        {
+            "id": "S018",
+            "name": "Pari Bhatt",
+            "rollNumber": "2024018",
+            "class": "10-A",
+            "email": "pari.bhatt@school.com",
+            "phone": "+91 98765 00018",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Pari",
+            "attendance": {
+                "present": 28,
+                "total": 30
+            },
+            "performance": 86,
+            "participation": 87,
+            "quizScores": [
+                86,
+                88,
+                84,
+                87,
+                89
+            ],
+            "lastActive": "2026-02-07T11:35:00+05:30"
+        },
+        {
+            "id": "S019",
+            "name": "Atharv Shetty",
+            "rollNumber": "2024019",
+            "class": "10-A",
+            "email": "atharv.shetty@school.com",
+            "phone": "+91 98765 00019",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Atharv",
+            "attendance": {
+                "present": 21,
+                "total": 30
+            },
+            "performance": 62,
+            "participation": 58,
+            "quizScores": [
+                62,
+                64,
+                60,
+                65,
+                63
+            ],
+            "lastActive": "2026-02-07T09:15:00+05:30"
+        },
+        {
+            "id": "S020",
+            "name": "Riya Menon",
+            "rollNumber": "2024020",
+            "class": "10-A",
+            "email": "riya.menon@school.com",
+            "phone": "+91 98765 00020",
+            "profilePic": "https://api.dicebear.com/7.x/avataaars/svg?seed=Riya",
+            "attendance": {
+                "present": 29,
+                "total": 30
+            },
+            "performance": 94,
+            "participation": 96,
+            "quizScores": [
+                94,
+                96,
+                92,
+                95,
+                97
+            ],
+            "lastActive": "2026-02-07T12:08:00+05:30"
+        }
+    ],
+    "metadata": {
+        "totalStudents": 20,
+        "class": "10-A",
+        "academicYear": "2024-2025",
+        "lastUpdated": "2026-02-07T12:12:50+05:30"
+    }
+}
