@@ -1,0 +1,21 @@
+.chart-container {
+    padding: var(--spacing-xl);
+}
+
+.chart-title {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    color: var(--dark-text);
+    margin: 0 0 var(--spacing-lg) 0;
+}
+
+.chart-wrapper {
+    height: 300px;
+    position: relative;
+}
+
+@media (max-width: 768px) {
+    .chart-wrapper {
+        height: 250px;
+    }
+}
