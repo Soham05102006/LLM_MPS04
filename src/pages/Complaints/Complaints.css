@@ -1,0 +1,307 @@
+.complaints-page {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+    height: calc(100vh - 120px);
+}
+
+.complaints-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.complaints-header h2 {
+    font-size: var(--font-size-2xl);
+    font-weight: 700;
+    color: var(--dark-text);
+    margin: 0 0 var(--spacing-xs) 0;
+}
+
+.complaints-subtitle {
+    font-size: var(--font-size-sm);
+    color: var(--dark-text-secondary);
+    margin: 0;
+}
+
+.filter-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md) var(--spacing-xl);
+    font-size: var(--font-size-base);
+    position: relative;
+    overflow: hidden;
+}
+
+.filter-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.5s;
+}
+
+.filter-btn:hover::before {
+    left: 100%;
+}
+
+.spinner {
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.complaints-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: var(--spacing-xl);
+    flex: 1;
+    overflow: hidden;
+}
+
+.complaints-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+    background: var(--dark-surface);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-xl);
+    overflow: hidden;
+}
+
+.complaints-section h3 {
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    color: var(--dark-text);
+    margin: 0;
+}
+
+.complaints-list,
+.filtered-list {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    padding-right: var(--spacing-sm);
+}
+
+.complaints-list::-webkit-scrollbar,
+.filtered-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.complaints-list::-webkit-scrollbar-track,
+.filtered-list::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-full);
+}
+
+.complaints-list::-webkit-scrollbar-thumb,
+.filtered-list::-webkit-scrollbar-thumb {
+    background: var(--primary-500);
+    border-radius: var(--radius-full);
+}
+
+.complaint-card {
+    padding: var(--spacing-lg);
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: var(--radius-lg);
+    border-left: 4px solid var(--primary-500);
+    transition: all var(--transition-fast);
+    position: relative;
+}
+
+.complaint-card:hover {
+    background: rgba(255, 255, 255, 0.05);
+    box-shadow: var(--shadow-lg);
+}
+
+.filtered-card {
+    border-left-color: var(--success-500);
+    background: rgba(14, 165, 233, 0.05);
+}
+
+.magic-sparkle {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    font-size: 2rem;
+    pointer-events: none;
+}
+
+.complaint-header-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-sm);
+}
+
+.complaint-id {
+    font-size: var(--font-size-xs);
+    font-weight: 700;
+    color: var(--primary-400);
+    background: rgba(14, 165, 233, 0.1);
+    padding: 4px 8px;
+    border-radius: var(--radius-sm);
+}
+
+.complaint-time {
+    font-size: var(--font-size-xs);
+    color: var(--dark-text-secondary);
+}
+
+.complaint-message {
+    font-size: var(--font-size-sm);
+    color: var(--dark-text);
+    line-height: 1.6;
+    margin: 0 0 var(--spacing-md) 0;
+}
+
+.complaint-footer {
+    display: flex;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+}
+
+.complaint-category {
+    font-size: var(--font-size-xs);
+    padding: 4px 12px;
+    border-radius: var(--radius-full);
+    color: white;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.complaint-badge {
+    font-size: var(--font-size-xs);
+    padding: 4px 12px;
+    border-radius: var(--radius-full);
+    font-weight: 600;
+}
+
+.complaint-badge.abusive {
+    background: var(--danger-500);
+    color: white;
+}
+
+.complaint-badge.low-importance {
+    background: var(--gray-600);
+    color: white;
+}
+
+.complaint-badge.verified {
+    background: var(--success-500);
+    color: white;
+}
+
+.filtered-header {
+    margin-bottom: var(--spacing-md);
+}
+
+.filtered-description {
+    font-size: var(--font-size-sm);
+    color: var(--dark-text-secondary);
+    margin: var(--spacing-xs) 0 0 0;
+}
+
+.empty-state,
+.filtering-state {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: var(--spacing-3xl);
+}
+
+.empty-icon {
+    font-size: 4rem;
+    margin-bottom: var(--spacing-lg);
+    opacity: 0.5;
+}
+
+.empty-state p {
+    color: var(--dark-text-secondary);
+    font-size: var(--font-size-sm);
+    max-width: 300px;
+}
+
+.ai-animation {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-lg);
+}
+
+.ai-brain {
+    font-size: 4rem;
+    filter: drop-shadow(0 0 20px rgba(14, 165, 233, 0.5));
+}
+
+.ai-text {
+    font-size: var(--font-size-base);
+    color: var(--primary-400);
+    font-weight: 600;
+    margin: 0;
+}
+
+.ai-progress {
+    width: 200px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+.ai-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary-500), var(--secondary-500));
+    border-radius: var(--radius-full);
+}
+
+@media (max-width: 1024px) {
+    .complaints-container {
+        grid-template-columns: 1fr;
+    }
+
+    .filtered-complaints {
+        min-height: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .complaints-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-md);
+    }
+
+    .filter-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .complaints-page {
+        height: auto;
+    }
+
+    .complaints-section {
+        min-height: 400px;
+    }
+}
